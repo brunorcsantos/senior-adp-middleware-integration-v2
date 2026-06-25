@@ -1,0 +1,715 @@
+Definir Funcao main();
+Definir Funcao consultarUSU_TADPCON();
+Definir Funcao cadastraUSU_TADPCON();
+Definir Funcao cadastraUSU_ADPTRA();
+Definir Funcao cadastraUSU_ADPALT();
+Definir Funcao cadastraUSU_ADPDOC();
+Definir Funcao cadastraUSU_ADPEND();
+Definir Funcao cadastraUSU_ADPCOM();
+Definir Funcao cadastraUSU_APDLOC();
+Definir Funcao cadastraUSU_ADPDEP();
+Definir Funcao cadastraUSU_ADPAFA();
+Definir Funcao cadastraUSU_ADPCCU();
+
+Definir Numero nSQlCod;
+Definir Alfa aSQlMsg;
+
+Definir Data dDatSol;
+Definir Numero nHorSol;
+
+Definir Alfa aUUIDSo;
+Definir Alfa aIDWKR;
+Definir Alfa aASSOID;
+Definir Alfa aNOMLEG;
+Definir Alfa aNicNam;
+Definir Alfa aNOMPRE;
+Definir Data dDATNAS;
+Definir Alfa aGENERO;
+Definir Alfa aESTCIV;
+Definir Alfa aCIVCUR;
+Definir Alfa aCODESC;
+Definir Alfa aESCOLA;
+Definir Alfa aINCATO;
+Definir Alfa aSTUDAN;
+Definir Alfa aNASCID;
+Definir Alfa aNASEST;
+Definir Alfa aNASSUB;
+Definir Alfa aNASPAI;
+Definir Alfa aNASFOR;
+Definir Alfa aRACAPE;
+Definir Alfa aNACION;
+Definir Data dDATADM;
+Definir Alfa aTRABST;
+Definir Data dTRADAT;
+Definir Alfa aJSONDA;
+
+Definir Alfa aTIPALD;
+Definir Alfa aVALALD;
+Definir Alfa aJSONDA;
+
+Definir Alfa aNUMDOC;
+Definir Alfa aTIPDOC;
+Definir Alfa aVALDOC;
+Definir Alfa aORGDOC;
+Definir Alfa aPAISDC;
+Definir Data dSTACOD;
+Definir Data dEXPDAT;
+
+Definir Alfa aLOGRAD;
+Definir Alfa aLOGRA2;
+Definir Alfa aLOGRA3;
+Definir Alfa aCIDADE;
+Definir Alfa aESTADO;
+Definir Alfa aSUBDIV;
+Definir Alfa aPAISCD;
+Definir Alfa aPOSTAL;
+Definir Alfa aNUMERO;
+Definir Alfa aBAIRRO;
+Definir Alfa aRUANOM;
+Definir Alfa aRUATIP;
+Definir Alfa aUNIDAD;
+Definir Alfa aTIPEND;
+
+Definir Alfa aTIPCOM;
+Definir Alfa aVALCOM;
+Definir Alfa aCATCOM;
+
+Definir Alfa aIDASGN;
+Definir Alfa aCODCAR;
+Definir Alfa aTITCAR;
+Definir Alfa aTIPEMP;
+Definir Alfa aCODPOS;
+Definir Alfa aSETOR;
+Definir Alfa aGESTOR;
+Definir Alfa aJORNAD;
+Definir Alfa aESTDEP;
+Definir Alfa aJSONDA;
+
+Definir Alfa aCODDEP;
+Definir Alfa aNOMDEP;
+Definir Alfa aDESDEP;
+Definir Alfa aCODPAI;
+Definir Alfa aNOMPAI;
+Definir Alfa aATIVO;
+Definir Data dDATVIG;
+Definir Alfa aCODFIL;
+Definir Alfa aNOMFIL;
+
+Definir Alfa aITEMID;
+Definir Data dDATAFA;
+Definir Numero nDURAFA;
+Definir Alfa aTIPAFA;
+Definir Alfa aDESAFA;
+Definir Data dDATRET;
+Definir Alfa aSTAFA;
+
+Definir Numero nLinha;
+Definir Numero nQtdLinhas;
+Definir Numero nSeqId;
+
+Definir Alfa aCODCCU;
+Definir Alfa aNOMCCU;
+Definir Numero nNUMEMP;
+
+cadastroWorkers.codret = 200;
+cadastroWorkers.msgret = "";
+
+main();
+
+Funcao main();
+{
+   @iniciarTransacao();@
+
+   consultarUSU_TADPCON();
+
+   se(cadastroWorkers.codret = 200){
+      @FinalizarTransacao();@
+   } senao {
+      @DesfazerTransacao();@
+   }
+}
+
+Funcao consultarUSU_TADPCON();
+{
+   Definir Cursor cCursor;
+
+   aUUIDSo = cadastroWorkers.uuidso;
+   dDatSol = datsis;
+   nHorSol = horsis;
+
+   cadastraUSU_TADPCON();
+
+   se((cadastroWorkers.codret = 200) e (cadastroWorkers.tadptra.QtdLinhas = 0) e (cadastroWorkers.tadpdep.QtdLinhas = 0) e (cadastroWorkers.tadpafa.QtdLinhas = 0)){
+      cadastroWorkers.codret = 500;
+      cadastroWorkers.msgret = "Pelo menos uma integração deve ser informada.";
+   }
+
+   se((cadastroWorkers.codret = 200) e (cadastroWorkers.tadpdep.QtdLinhas > 0))
+      cadastraUSU_ADPDEP();
+
+   se((cadastroWorkers.codret = 200) e (cadastroWorkers.tadptra.QtdLinhas > 0))
+      cadastraUSU_ADPTRA();
+
+   se((cadastroWorkers.codret = 200) e (cadastroWorkers.tadpafa.QtdLinhas > 0))
+      cadastraUSU_ADPAFA();
+}
+
+Funcao cadastraUSU_TADPCON();
+{
+   ExecSQLEx(" \
+      INSERT INTO USU_TADPCON (   \
+         USU_UUIDSo,   \
+         USU_DatSol,   \
+         USU_HorSol  \
+      ) VALUES (  \
+         :aUUIDSo, \
+         :dDatSol, \
+         :nHorSol   \
+      )  \
+   ", nSQlCod, aSQlMsg);
+
+   se(nSQlCod <> 0){
+      cCursor.SQL "SELECT USU_DatSol, USU_HorSol FROM USU_TADPCON WHERE USU_UUIDSO = :aUUIDSo";
+
+      cCursor.AbrirCursor();
+
+      se(cCursor.Achou){
+         dDatSol = cCursor.USU_DatSol;
+         nHorSol = cCursor.USU_HorSol;
+
+         cadastroWorkers.codret = 200;
+         cadastroWorkers.msgret = "";
+      } senao {
+         cadastroWorkers.codret = 500;
+         cadastroWorkers.msgret = "A consulta do Id da solicitação não pode ser feita: " + aSQlMsg;
+      }
+
+      cCursor.FecharCursor();
+   }
+}
+
+Funcao cadastraUSU_ADPTRA();
+{
+   Definir Numero nLinhaPrincipal;
+   Definir Numero nQtdLinhasPrincipal;
+
+   nQtdLinhasPrincipal = cadastroWorkers.tadptra.QtdLinhas;
+
+   enquanto ((nLinhaPrincipal < nQtdLinhasPrincipal) e (cadastroWorkers.codret = 200)) {
+
+      cadastroWorkers.tadptra.LinhaAtual = nLinhaPrincipal;
+
+      aIDWKR = cadastroWorkers.tadptra.idwkr;
+      aASSOID = cadastroWorkers.tadptra.assoid;
+      aNOMLEG = cadastroWorkers.tadptra.nomleg;
+      aNicNam = cadastroWorkers.tadptra.nicnam;
+      aNOMPRE = cadastroWorkers.tadptra.nompre;
+      dDATNAS = cadastroWorkers.tadptra.datnas;
+      aGENERO = cadastroWorkers.tadptra.genero;
+      aESTCIV = cadastroWorkers.tadptra.estciv;
+      aCIVCUR = cadastroWorkers.tadptra.civcur;
+      aCODESC = cadastroWorkers.tadptra.codesc;
+      aESCOLA = cadastroWorkers.tadptra.escola;
+      aINCATO = cadastroWorkers.tadptra.incato;
+      aSTUDAN = cadastroWorkers.tadptra.studan;
+      aNASCID = cadastroWorkers.tadptra.nascid;
+      aNASEST = cadastroWorkers.tadptra.nasest;
+      aNASSUB = cadastroWorkers.tadptra.nassub;
+      aNASPAI = cadastroWorkers.tadptra.naspai;
+      aNASFOR = cadastroWorkers.tadptra.nasfor;
+      aRACAPE = cadastroWorkers.tadptra.racape;
+      aNACION = cadastroWorkers.tadptra.nacion;
+      dDATADM = cadastroWorkers.tadptra.datadm;
+      aTRABST = cadastroWorkers.tadptra.trabst;
+      dTRADAT = cadastroWorkers.tadptra.tradat;
+      aJSONDA = cadastroWorkers.tadptra.jsonda;
+   
+      ExecSQLEx(" \
+         INSERT INTO USU_TADPTRA (   \
+            USU_UUIDSo,   \
+            USU_IDWKR,   \
+            USU_ASSOID,  \
+            USU_NOMLEG,  \
+            USU_NicNam,  \
+            USU_NOMPRE,  \
+            USU_DATNAS,  \
+            USU_GENERO,  \
+            USU_ESTCIV,  \
+            USU_CIVCUR,  \
+            USU_CODESC,  \
+            USU_ESCOLA,  \
+            USU_INCATO,  \
+            USU_STUDAN,  \
+            USU_NASCID,  \
+            USU_NASEST,  \
+            USU_NASSUB,  \
+            USU_NASPAI,  \
+            USU_NASFOR,  \
+            USU_RACAPE,  \
+            USU_DATADM,  \
+            USU_TRABST,  \
+            USU_TRADAT,  \
+            USU_JSONDA   \
+         ) VALUES (  \
+            :aUUIDSo, \
+            :aIDWKR, \
+            :aASSOID,   \
+            :aNOMLEG,   \
+            :aNicNam,   \
+            :aNOMPRE,   \
+            :dDATNAS,   \
+            :aGENERO,   \
+            :aESTCIV,   \
+            :aCIVCUR,   \
+            :aCODESC,   \
+            :aESCOLA,   \
+            :aINCATO,   \
+            :aSTUDAN,   \
+            :aNASCID,   \
+            :aNASEST,   \
+            :aNASSUB,   \
+            :aNASPAI,   \
+            :aNASFOR,   \
+            :aRACAPE,   \
+            :dDATADM,   \
+            :aTRABST,   \
+            :dTRADAT,   \
+            :aJSONDA    \
+         )  \
+      ", nSQlCod, aSQlMsg);
+   
+      se(nSQlCod <> 0){
+         cadastroWorkers.codret = 500;
+         cadastroWorkers.msgret = "Não foi possivel inserir na tabela USU_TADPTRA. Error: " + aSQlMsg;
+      } senao {
+         se(cadastroWorkers.codret = 200)
+            cadastraUSU_ADPALT();
+   
+         se(cadastroWorkers.codret = 200)
+            cadastraUSU_ADPDOC();
+   
+         se(cadastroWorkers.codret = 200)
+            cadastraUSU_ADPEND();
+   
+         se(cadastroWorkers.codret = 200)
+            cadastraUSU_ADPCOM();
+   
+         se(cadastroWorkers.codret = 200)
+            cadastraUSU_APDLOC();
+      }
+
+      nLinhaPrincipal++;
+   }
+
+}
+
+Funcao cadastraUSU_ADPALT();
+{
+   nLinha = 0;
+   nQtdLinhas = cadastroWorkers.tadptra.tadpalt.QtdLinhas;
+
+   enquanto ((nLinha < nQtdLinhas) e (cadastroWorkers.codret = 200)) {
+
+      cadastroWorkers.tadptra.tadpalt.LinhaAtual = nLinha;
+
+      aTIPALD = cadastroWorkers.tadptra.tadpalt.tipald;
+      aVALALD = cadastroWorkers.tadptra.tadpalt.valald;
+      aJSONDA = cadastroWorkers.tadptra.tadpalt.jsonda;
+
+      nSeqId = nLinha + 1;
+
+      ExecSQLEx(" \
+         INSERT INTO USU_TADPALT (   \
+            USU_UUIDSo       \
+            ,USU_IDWKR       \
+            ,USU_SeqID       \
+            ,USU_TIPALD     \
+            ,USU_VALALD     \
+            ,USU_JSONDA     \
+         ) VALUES (     \
+            :aUUIDSo     \
+            ,:aIDWKR     \
+            ,:nSeqId     \
+            ,:aTIPALD   \
+            ,:aVALALD   \
+            ,:aJSONDA   \
+         )  \
+      ", nSQlCod, aSQlMsg);
+   
+      se(nSQlCod <> 0){
+         cadastroWorkers.codret = 500;
+         cadastroWorkers.msgret = "Não foi possivel inserir na tabela USU_TADPAlt. Error: " +  aSQlMsg;
+      }
+
+      nLinha++;
+   }
+}
+
+Funcao cadastraUSU_ADPDOC();
+{
+   nLinha = 0;
+   nQtdLinhas = cadastroWorkers.tadptra.tadpdoc.QtdLinhas;
+
+   enquanto ((nLinha < nQtdLinhas) e (cadastroWorkers.codret = 200)) {
+
+      cadastroWorkers.tadptra.tadpdoc.LinhaAtual = nLinha;
+
+      aNUMDOC = cadastroWorkers.tadptra.tadpdoc.numdoc;
+      aTIPDOC = cadastroWorkers.tadptra.tadpdoc.tipdoc;
+      aVALDOC = cadastroWorkers.tadptra.tadpdoc.valdoc;
+      aORGDOC = cadastroWorkers.tadptra.tadpdoc.orgdoc;
+      aPAISDC = cadastroWorkers.tadptra.tadpdoc.paisdc;
+      dSTACOD = cadastroWorkers.tadptra.tadpdoc.stacod;
+      dEXPDAT = cadastroWorkers.tadptra.tadpdoc.expdat;
+      aJSONDA = cadastroWorkers.tadptra.tadpdoc.jsonda;
+
+      nSeqId = nLinha + 1;
+      
+      ExecSQLEx("\
+         INSERT INTO  USU_TADPDOC(   \
+            USU_UUIDSo    \
+            ,USU_IDWKR   \
+            ,USU_SeqID      \
+            ,USU_NUMDOC \
+            ,USU_TIPDOC \
+            ,USU_VALDOC \
+            ,USU_ORGDOC \
+            ,USU_PAISDC \
+            ,USU_STACOD \
+            ,USU_EXPDAT \
+            ,USU_JSONDA \
+         ) VALUES (  \
+            :aUUIDSo  \     
+            ,:aIDWKR  \
+            ,:nSeqId  \
+            ,:aNUMDOC \
+            ,:aTIPDOC \
+            ,:aVALDOC \
+            ,:aORGDOC \
+            ,:aPAISDC \
+            ,:dSTACOD \
+            ,:dEXPDAT \
+            ,:aJSONDA \
+         )  \
+      ", nSQlCod, aSQlMsg);
+   
+      se(nSQlCod <> 0){
+         cadastroWorkers.codret = 500;
+         cadastroWorkers.msgret = "Não foi possivel inserir na tabela USU_TADPDOC. Error: " +  aSQlMsg;
+      }
+
+      nLinha++;
+   }
+
+}
+
+Funcao cadastraUSU_ADPEND();
+{
+
+   nSeqId = 1;
+   aLOGRAD = cadastroWorkers.tadptra.tadpend.lograd;
+   aLOGRA2 = cadastroWorkers.tadptra.tadpend.logra2;
+   aLOGRA3 = cadastroWorkers.tadptra.tadpend.logra3;
+   aCIDADE = cadastroWorkers.tadptra.tadpend.cidade;
+   aESTADO = cadastroWorkers.tadptra.tadpend.estado;
+   aSUBDIV = cadastroWorkers.tadptra.tadpend.subdiv;
+   aPAISCD = cadastroWorkers.tadptra.tadpend.paiscd;
+   aPOSTAL = cadastroWorkers.tadptra.tadpend.postal;
+   aNUMERO = cadastroWorkers.tadptra.tadpend.numero;
+   aBAIRRO = cadastroWorkers.tadptra.tadpend.bairro;
+   aRUANOM = cadastroWorkers.tadptra.tadpend.ruanom;
+   aRUATIP = cadastroWorkers.tadptra.tadpend.ruatip;
+   aUNIDAD = cadastroWorkers.tadptra.tadpend.unidad;
+   aTIPEND = cadastroWorkers.tadptra.tadpend.tipend;
+   aJSONDA = cadastroWorkers.tadptra.tadpend.jsonda;
+
+   ExecSQLEx("\
+      INSERT INTO  USU_TADPEND (   \
+         USU_UUIDSo    \
+         ,USU_IDWKR   \
+         ,USU_SeqID      \
+         ,USU_LOGRAD  \
+         ,USU_LOGRA2 \
+         ,USU_LOGRA3 \
+         ,USU_CIDADE \
+         ,USU_ESTADO \
+         ,USU_SUBDIV \
+         ,USU_PAISCD \
+         ,USU_POSTAL \
+         ,USU_NUMERO \
+         ,USU_BAIRRO \
+         ,USU_RUANOM \
+         ,USU_RUATIP \
+         ,USU_UNIDAD \
+         ,USU_TIPEND \
+         ,USU_JSONDA \
+      ) VALUES (  \
+         :aUUIDSo  \     
+         ,:aIDWKR  \
+         ,:nSeqId  \
+         ,:aLOGRAD   \
+         ,:aLOGRA2   \
+         ,:aLOGRA3   \
+         ,:aCIDADE   \
+         ,:aESTADO   \
+         ,:aSUBDIV   \
+         ,:aPAISCD   \
+         ,:aPOSTAL   \
+         ,:aNUMERO   \
+         ,:aBAIRRO   \
+         ,:aRUANOM   \
+         ,:aRUATIP   \
+         ,:aUNIDAD   \
+         ,:aTIPEND   \
+         ,:aJSONDA   \
+      )  \
+   ", nSQlCod, aSQlMsg);
+
+   se(nSQlCod <> 0){
+      cadastroWorkers.codret = 500;
+      cadastroWorkers.msgret = "Não foi possivel inserir na tabela USU_TADPEND. Error: " +  aSQlMsg;
+   }
+}
+
+Funcao cadastraUSU_ADPCOM();
+{
+   nLinha = 0;
+   nQtdLinhas = cadastroWorkers.tadptra.tadpcom.QtdLinhas;
+
+   enquanto ((nLinha < nQtdLinhas) e (cadastroWorkers.codret = 200)) {
+
+      cadastroWorkers.tadptra.tadpcom.LinhaAtual = nLinha;
+      aTIPCOM = cadastroWorkers.tadptra.tadpcom.tipcom;
+      aVALCOM = cadastroWorkers.tadptra.tadpcom.valcom;
+      aCATCOM = cadastroWorkers.tadptra.tadpcom.catcom;
+      aJSONDA = cadastroWorkers.tadptra.tadpcom.jsonda;
+
+      nSeqId = nLinha + 1;
+
+      ExecSQLEx("\
+         INSERT INTO USU_TADPCOM(   \
+            USU_UUIDSo  \
+            ,USU_IDWKR  \
+            ,USU_SEQID  \
+            ,USU_TIPCOM \
+            ,USU_VALCOM \
+            ,USU_CATCOM \
+            ,USU_JSONDA \
+         ) VALUES (  \
+            :aUUIDSo  \     
+            ,:aIDWKR  \
+            ,:nSeqId  \
+            ,:aTIPCOM   \
+            ,:aVALCOM   \
+            ,:aCATCOM   \
+            ,:aJSONDA   \
+         )  \
+      ", nSQlCod, aSQlMsg);
+
+      se(nSQlCod <> 0){
+         cadastroWorkers.codret = 500;
+         cadastroWorkers.msgret = "Não foi possivel inserir na tabela USU_TADPCOM. Error: " +  aSQlMsg;
+      }
+
+      nLinha++;
+   }
+}
+
+Funcao cadastraUSU_APDLOC();
+{
+   nLinha = 0;
+   QtdLinhas = cadastroWorkers.tadptra.tadpcom.QtdLinhas;
+
+   enquanto ((nLinha < nQtdLinhas) e (cadastroWorkers.codret = 200)) {
+
+      cadastroWorkers.tadptra.tadploc.LinhaAtual = nLinha;
+
+      aIDASGN = cadastroWorkers.tadptra.tadploc.idasgn;
+      aCODCAR = cadastroWorkers.tadptra.tadploc.codcar;
+      aTITCAR = cadastroWorkers.tadptra.tadploc.titcar;
+      aTIPEMP = cadastroWorkers.tadptra.tadploc.tipemp;
+      aCODPOS = cadastroWorkers.tadptra.tadploc.codpos;
+      aSETOR = cadastroWorkers.tadptra.tadploc.setor;
+      aGESTOR = cadastroWorkers.tadptra.tadploc.gestor;
+      aJORNAD = cadastroWorkers.tadptra.tadploc.jornad;
+      aESTDEP = cadastroWorkers.tadptra.tadploc.estdep;
+      aJSONDA = cadastroWorkers.tadptra.tadploc.jsonda;
+      aJSONDA = cadastroWorkers.tadptra.tadploc.jsonda;
+
+      /* ExecSQLEx("\
+         INSERT INTO USU_TAPDLOC(   \
+            USU_UUIDSo  \
+            ,USU_IDWKR  \
+            ,USU_SEQID  \
+            ,USU_IDASGN \
+            ,USU_CODCAR \
+            ,USU_TITCAR \
+            ,USU_TIPEMP \
+            ,USU_CODPOS \
+            ,USU_SETOR  \
+            ,USU_GESTOR \
+            ,USU_JORNAD \
+            ,USU_ESTDEP \
+            ,USU_JSONDA \
+         ) VALUES (  \
+            :aUUIDSo  \     
+            ,:aIDWKR  \
+            ,:nSeqId  \
+            ,:aIDASGN \
+            ,:aCODCAR \
+            ,:aTITCAR \
+            ,:aTIPEMP \
+            ,:aCODPOS \
+            ,:aSETOR  \
+            ,:aGESTOR \
+            ,:aJORNAD \
+            ,:aESTDEP \
+            ,:aJSONDA \
+         )  \
+      ", nSQlCod, aSQlMsg); */
+
+      se(nSQlCod <> 0){
+         cadastroWorkers.codret = 500;
+         cadastroWorkers.msgret = "Não foi possivel inserir na tabela USU_TADPLOC. Error: " +  aSQlMsg;
+      }
+
+      nLinha++;
+   }
+}
+
+Funcao cadastraUSU_ADPDEP();
+{
+   nLinha = 0;
+   nQtdLinhas = cadastroWorkers.tadpdep.QtdLinhas;
+
+   enquanto ((nLinha < nQtdLinhas) e (cadastroWorkers.codret = 200)) {
+      cadastroWorkers.tadpdep.LinhaAtual = nLinha;
+
+      aCODDEP = cadastroWorkers.tadpdep.coddep;
+      aNOMDEP = cadastroWorkers.tadpdep.nomdep;
+      aDESDEP = cadastroWorkers.tadpdep.desdep;
+      aCODPAI = cadastroWorkers.tadpdep.codpai;
+      aNOMPAI = cadastroWorkers.tadpdep.nompai;
+      aATIVO = cadastroWorkers.tadpdep.ativo;
+      dDATVIG = cadastroWorkers.tadpdep.datvig;
+      aCODFIL = cadastroWorkers.tadpdep.codfil;
+      aNOMFIL = cadastroWorkers.tadpdep.nomfil;
+      aCODCCU = cadastroWorkers.tadpdep.codccu;
+      aNOMCCU = cadastroWorkers.tadpdep.nomccu;
+      nNUMEMP = cadastroWorkers.tadpdep.numemp;
+
+      ExecSQLEx("\
+         INSERT INTO USU_TADPDEP(   \
+            USU_UUIDSO \
+            ,USU_CODDEP \
+            ,USU_NOMDEP \
+            ,USU_DESDEP \
+            ,USU_CODPAI \
+            ,USU_NOMPAI \
+            ,USU_ATIVO  \
+            ,USU_DATVIG \
+            ,USU_CODFIL \
+            ,USU_NOMFIL \
+         ) VALUES (  \
+            :aUUIDSo  \
+            ,:aCODDEP \
+            ,:aNOMDEP \
+            ,:aDESDEP \
+            ,:aCODPAI \
+            ,:aNOMPAI \
+            ,:aATIVO  \
+            ,:dDATVIG \
+            ,:aCODFIL \
+            ,:aNOMFIL \
+         )  \
+      ", nSQlCod, aSQlMsg);
+
+      se(nSQlCod <> 0){
+         cadastroWorkers.codret = 500;
+         cadastroWorkers.msgret = "Não foi possivel inserir na tabela USU_TADPDEP. Error: " + aSQlMsg;
+      } senao {
+         se((cadastroWorkers.codret = 200) e (aCODCCU <> ""))
+            cadastraUSU_ADPCCU();
+      }
+
+      nLinha++;
+   }
+}
+
+Funcao cadastraUSU_ADPAFA();
+{
+   nLinha = 0;
+   nQtdLinhas = cadastroWorkers.tadpafa.QtdLinhas;
+
+   enquanto ((nLinha < nQtdLinhas) e (cadastroWorkers.codret = 200)) {
+      cadastroWorkers.tadpafa.LinhaAtual = nLinha;
+
+      aIDWKR = cadastroWorkers.tadpafa.idwkr;
+      aASSOID = cadastroWorkers.tadpafa.assoid;
+      aITEMID = cadastroWorkers.tadpafa.itemid;
+      dDATAFA = cadastroWorkers.tadpafa.datafa;
+      nDURAFA = cadastroWorkers.tadpafa.durafa;
+      aTIPAFA = cadastroWorkers.tadpafa.tipafa;
+      aDESAFA = cadastroWorkers.tadpafa.desafa;
+      dDATRET = cadastroWorkers.tadpafa.datret;
+      aSTAFA = cadastroWorkers.tadpafa.stafa;
+
+      ExecSQLEx("\
+         INSERT INTO USU_TADPAFA(   \
+            USU_UUIDSO \
+            ,USU_IDWKR \
+            ,USU_ASSOID \
+            ,USU_ITEMID \
+            ,USU_DATAFA \
+            ,USU_DURAFA \
+            ,USU_TIPAFA \
+            ,USU_DESAFA \
+            ,USU_DATRET \
+            ,USU_STAFA  \
+         ) VALUES (  \
+            :aUUIDSo  \
+            ,:aIDWKR  \
+            ,:aASSOID \
+            ,:aITEMID \
+            ,:dDATAFA \
+            ,:nDURAFA \
+            ,:aTIPAFA \
+            ,:aDESAFA \
+            ,:dDATRET \
+            ,:aSTAFA  \
+         )  \
+      ", nSQlCod, aSQlMsg);
+
+      se(nSQlCod <> 0){
+         cadastroWorkers.codret = 500;
+         cadastroWorkers.msgret = "Não foi possivel inserir na tabela USU_TADPAFA. Error: " +  aSQlMsg;
+      }
+
+      nLinha++;
+   }
+}
+
+
+Funcao cadastraUSU_ADPCCU();
+{
+   ExecSQLEx("\
+      INSERT INTO USU_TADPCCU(   \
+         USU_UUIDSO  \
+         ,USU_CODDEP \
+         ,USU_NUMEMP \
+         ,USU_CODCCU \
+         ,USU_NOMCCU \
+      ) VALUES (     \
+         :aUUIDSo    \
+         ,:aCODDEP   \
+         ,:nNUMEMP   \
+         ,:aCODCCU   \
+         ,:aNOMCCU   \
+      )  \
+   ", nSQlCod, aSQlMsg);
+
+   se(nSQlCod <> 0){
+      cadastroWorkers.codret = 500;
+      cadastroWorkers.msgret = "Não foi possivel inserir na tabela USU_TADPCCU. Error: " + aSQlMsg;
+   }
+}

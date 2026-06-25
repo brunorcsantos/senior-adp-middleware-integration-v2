@@ -1,0 +1,1543 @@
+{
+    "organizationDepartments": [
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0100.0000",
+                "shortName": "DIRETORIA DESATIVAR"
+            },
+            "departmentDescription": "DIRETORIA DESATIVAR",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0100.0000",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0100.0000"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0100.0006",
+                "shortName": "DIRETORIA"
+            },
+            "departmentDescription": "DIRETORIA",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0100.0006",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0100.0006"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0101.0006",
+                "shortName": "TECNOLOGIA DA INFORMAÇÃO"
+            },
+            "departmentDescription": "TECNOLOGIA DA INFORMAÇÃO",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0101.0006",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0101.0006"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0102.0006",
+                "shortName": "ADMINISTRATIVO FINANCEIRO"
+            },
+            "departmentDescription": "ADMINISTRATIVO FINANCEIRO",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0102.0006",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0102.0006"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0103.0001",
+                "shortName": "KLOK ADMINISTRATIVO"
+            },
+            "departmentDescription": "KLOK ADMINISTRATIVO",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0103.0001",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0103.0001"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0104.0001",
+                "shortName": "DIVISAO KLOK/LOGISTICA"
+            },
+            "departmentDescription": "DIVISAO KLOK/LOGISTICA",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0104.0001",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0104.0001"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0105.0002",
+                "shortName": "INTERMEDIAÇÃO ADMINISTRATIVO"
+            },
+            "departmentDescription": "INTERMEDIAÇÃO ADMINISTRATIVO",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0105.0002",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0105.0002"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0106.0002",
+                "shortName": "DIVISAO INTERM/LOGISTICA"
+            },
+            "departmentDescription": "DIVISAO INTERM/LOGISTICA",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0106.0002",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0106.0002"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0107.0003",
+                "shortName": "DIVISAO EXPORTACAO/ADMIN"
+            },
+            "departmentDescription": "DIVISAO EXPORTACAO/ADMIN",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0107.0003",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0107.0003"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0109.0008",
+                "shortName": "MARKETING E PRODUTO"
+            },
+            "departmentDescription": "MARKETING E PRODUTO",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0109.0008",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0109.0008"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0110.0006",
+                "shortName": "PESSOAS & GESTÃO"
+            },
+            "departmentDescription": "PESSOAS & GESTÃO",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0110.0006",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0110.0006"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0111.0001",
+                "shortName": "DEPARTAMENTO QUALIDADE"
+            },
+            "departmentDescription": "DEPARTAMENTO QUALIDADE",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0111.0001",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0111.0001"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0113.0005",
+                "shortName": "MANUTENÇÃO E FACILIDADES"
+            },
+            "departmentDescription": "MANUTENÇÃO E FACILIDADES",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0113.0005",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0113.0005"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0115.0005",
+                "shortName": "LOGÍSTICA "
+            },
+            "departmentDescription": "LOGÍSTICA ",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0115.0005",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0115.0005"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0116.0004",
+                "shortName": "DIVISAO MATERIAL CIRCULANTE"
+            },
+            "departmentDescription": "DIVISAO MATERIAL CIRCULANTE",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0116.0004",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0116.0004"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0116.0005",
+                "shortName": "MATERIAL CIRCULANTE "
+            },
+            "departmentDescription": "MATERIAL CIRCULANTE",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0116.0005",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0116.0005"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0118.0006",
+                "shortName": "INOVAÇÃO E MUDANÇAS"
+            },
+            "departmentDescription": "INOVAÇÃO E MUDANÇA",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0118.0006",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0118.0006"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0119.0006",
+                "shortName": "DEPTO PLANEJAMENTO"
+            },
+            "departmentDescription": "DEPTO PLANEJAMENTO",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0119.0006",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0119.0006"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0120.0007",
+                "shortName": "CONSELHO ADMINISTRATIVO"
+            },
+            "departmentDescription": "CONSELHO ADMINISTRATIVO",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0120.0007",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0120.0007"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0121.0007",
+                "shortName": "CONSELHO FISCAL"
+            },
+            "departmentDescription": "CONSELHO FISCAL",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0121.0007",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0121.0007"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0123.0008",
+                "shortName": "DEPTO MARKETING INSTITUCIONAL"
+            },
+            "departmentDescription": "DEPTO MARKETING INSTITUCIONAL",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0123.0008",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0123.0008"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0124.0008",
+                "shortName": "DEPTO MARKETING PROMOCIONAL"
+            },
+            "departmentDescription": "DEPTO MARKETING PROMOCIONAL",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0124.0008",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0124.0008"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0126.0004",
+                "shortName": "DEPARTAMENTO PORTA VASOS"
+            },
+            "departmentDescription": "DEPARTAMENTO PORTA VASOS",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0126.0004",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0126.0004"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0129.0009",
+                "shortName": "DEPARTAMENTO NOVO VEILING"
+            },
+            "departmentDescription": "DEPARTAMENTO NOVO VEILING",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0129.0009",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0129.0009"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0131.0004",
+                "shortName": "DEPTO NOVO/CESTO/SUPORTE"
+            },
+            "departmentDescription": "DEPTO NOVO/CESTO/SUPORTE",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0131.0004",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0131.0004"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0135.0004",
+                "shortName": "DEPTO. M C SERRALHERIA"
+            },
+            "departmentDescription": "DEPTO. M C SERRALHERIA",
+            "activeIndicator": false,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0135.0004",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0135.0004"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_001_0141.0002",
+                "shortName": "TRADE MARKETING"
+            },
+            "departmentDescription": "TRADE MARKETING",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_001",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Área Rural 1",
+                "lineTwo": "Área Rural de Santo Antônio de Posse, Santo Antônio de Posse, SP",
+                "lineThree": "13834899",
+                "cityName": "Santo Antônio de Posse",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "SP",
+                    "shortName": "São Paulo",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "13834899",
+                "buildingNumber": "1",
+                "blockName": "Área Rural de Santo Antônio de Posse",
+                "streetName": "Rural",
+                "streetTypeCode": {
+                    "shortName": "Área"
+                }
+            },
+            "itemID": "D_001_001_0141.0002",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0141.0002"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_002_0108.0006",
+                "shortName": "CENTRO DE DISTRIBUIÇÃO UBERLÂNDIA"
+            },
+            "departmentDescription": "CENTRO DE DISTRIBUIÇÃO UBERLÂNDIA",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_002",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Rua Odorico Luiz de Oliveira 300 GALPAOGL",
+                "lineTwo": "Distrito Industrial, Uberlândia, MG",
+                "lineThree": "38402337",
+                "cityName": "Uberlândia",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "MG",
+                    "shortName": "Minas Gerais",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "38402337",
+                "buildingNumber": "300",
+                "blockName": "Distrito Industrial",
+                "streetName": "Odorico Luiz de Oliveira",
+                "streetTypeCode": {
+                    "shortName": "Rua"
+                },
+                "unit": "GALPAOGL"
+            },
+            "itemID": "D_001_002_0108.0006",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0108.0006"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        },
+        {
+            "departmentCode": {
+                "codeValue": "E_1_001_002_0115.0005",
+                "shortName": "LOGISTICA E FACILIDADES"
+            },
+            "departmentDescription": "LOGISTICA E FACILIDADES",
+            "activeIndicator": true,
+            "assignedLocation": {
+                "nameCode": {
+                    "codeValue": "E_001_002",
+                    "shortName": "COOPERATIVA VEILING HOLAMBRA"
+                },
+                "lineOne": "Rua Odorico Luiz de Oliveira 300 GALPAOGL",
+                "lineTwo": "Distrito Industrial, Uberlândia, MG",
+                "lineThree": "38402337",
+                "cityName": "Uberlândia",
+                "countrySubdivisionLevel1": {
+                    "codeValue": "MG",
+                    "shortName": "Minas Gerais",
+                    "subdivisionType": "STATE"
+                },
+                "countryCode": "BR",
+                "postalCode": "38402337",
+                "buildingNumber": "300",
+                "blockName": "Distrito Industrial",
+                "streetName": "Odorico Luiz de Oliveira",
+                "streetTypeCode": {
+                    "shortName": "Rua"
+                },
+                "unit": "GALPAOGL"
+            },
+            "itemID": "D_001_002_0115.0005",
+            "organizationName": "COOPERATIVA VEILING HOLAMBRA",
+            "auxilliaryFields": [
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Interface Code"
+                    },
+                    "stringValue": "0115.0005"
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Counterpart Code"
+                    },
+                    "stringValue": ""
+                },
+                {
+                    "nameCode": {
+                        "shortName": "Accounting Code Division"
+                    },
+                    "stringValue": ""
+                }
+            ]
+        }
+    ]
+}
